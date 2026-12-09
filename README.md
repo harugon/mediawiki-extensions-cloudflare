@@ -11,8 +11,8 @@
 
 ## Requirements
 
-- PHP 8.0
-- MediaWiki 1.43
+- PHP 8.0（MediaWiki 1.47 では 8.3 以上）
+- MediaWiki 1.43 以降（1.47 LTS に対応）
 
 ## Install
 

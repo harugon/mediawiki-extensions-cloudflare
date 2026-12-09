@@ -2,6 +2,13 @@
 
 All notable changes to this extension are documented in this file.
 
+## Unreleased
+
+### Changed
+
+- Verified compatibility with MediaWiki 1.47 LTS.
+- Replaced the deprecated global class aliases `Config`, `GlobalVarConfig` and `EventRelayer` with their namespaced names (available since MediaWiki 1.43).
+
 ## 0.4.0
 
 This release adds Cloudflare API Token authentication support and improves MediaWiki purge handling.

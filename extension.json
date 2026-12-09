@@ -36,7 +36,7 @@
 		"MediaWiki\\Extension\\Cloudflare\\": "includes/"
 	},
 	"ConfigRegistry": {
-		"cloudflare": "GlobalVarConfig::newInstance"
+		"cloudflare": "MediaWiki\\Config\\GlobalVarConfig::newInstance"
 	},
 	"config": {
 		"CloudflareAPIToken": {
