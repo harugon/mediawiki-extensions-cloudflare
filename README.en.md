@@ -5,8 +5,8 @@ This extension purges Cloudflare cache when updating pages or re-uploading image
 It's recommended to read the page [Using CloudFlare with MediaWiki – harugon's blog](https://blog.r9g.net/archives/121) before installation.
 
 ## Requirements
-- PHP 8.0
-- MediaWiki 1.43
+- PHP 8.0 (8.3 or later on MediaWiki 1.47)
+- MediaWiki 1.43 or later (supports 1.47 LTS)
 
 ## Install
 

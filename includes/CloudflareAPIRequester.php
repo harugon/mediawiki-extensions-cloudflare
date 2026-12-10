@@ -2,8 +2,8 @@
 
 namespace MediaWiki\Extension\Cloudflare;
 
-use Config;
 use GuzzleHttp\Exception\RequestException;
+use MediaWiki\Config\Config;
 use MediaWiki\Http\HttpRequestFactory;
 use Psr\Log\LoggerInterface;
 use RuntimeException;

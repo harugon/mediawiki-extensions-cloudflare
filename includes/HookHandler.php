@@ -2,8 +2,8 @@
 
 namespace MediaWiki\Extension\Cloudflare;
 
-use Config;
 use ManualLogEntry;
+use MediaWiki\Config\Config;
 use MediaWiki\Hook\LocalFilePurgeThumbnailsHook;
 use MediaWiki\Hook\PageMoveCompleteHook;
 use MediaWiki\Page\Hook\ArticlePurgeHook;
@@ -19,7 +19,6 @@ use MediaWiki\Title\TitleFactory;
  *
  * https://developers.cloudflare.com/cache/concepts/default-cache-behavior/
  * historyページはキャッシュされないmax-age=0のため
- *
  */
 class HookHandler implements
 	ArticlePurgeHook,
@@ -158,20 +157,20 @@ class HookHandler implements
 				$purgeUrl = [];
 				$originalUrl = $file->getUrl();
 				$expandedOriginal = $this->expandURL( $originalUrl );
-				if ( $expandedOriginal !== null ) {
-					$purgeUrl[] = $expandedOriginal;
-				}
+			if ( $expandedOriginal !== null ) {
+				$purgeUrl[] = $expandedOriginal;
+			}
 				// オリジナル画像のURLを追加　アーカイブ画像の場合は削除する必要がないが判別方法がわからないので追加
 
-				foreach ( $urls as $url ) {
-					$expandedUrl = $this->expandURL( $url );
-					if ( $expandedUrl !== null ) {
-						$purgeUrl[] = $expandedUrl;
-					}
+			foreach ( $urls as $url ) {
+				$expandedUrl = $this->expandURL( $url );
+				if ( $expandedUrl !== null ) {
+					$purgeUrl[] = $expandedUrl;
 				}
-				if ( count( $purgeUrl ) > 0 ) {
-					$this->cloudflareAPIRequester->cachePurge( $purgeUrl );
-				}
+			}
+			if ( count( $purgeUrl ) > 0 ) {
+				$this->cloudflareAPIRequester->cachePurge( $purgeUrl );
+			}
 		}
 	}
 }

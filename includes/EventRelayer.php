@@ -5,7 +5,7 @@ use MediaWiki\Config\Config;
 use MediaWiki\MediaWikiServices;
 use RuntimeException;
 
-class EventRelayer extends \EventRelayer {
+class EventRelayer extends \Wikimedia\EventRelayer\EventRelayer {
 	use UrlExpander;
 
 	/**

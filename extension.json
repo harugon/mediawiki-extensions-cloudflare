@@ -1,6 +1,6 @@
 {
 	"name": "Cloudflare",
-	"version": "0.4.0",
+	"version": "0.5.0",
 	"author": [
 		"harugon"
 	],
@@ -36,7 +36,7 @@
 		"MediaWiki\\Extension\\Cloudflare\\": "includes/"
 	},
 	"ConfigRegistry": {
-		"cloudflare": "GlobalVarConfig::newInstance"
+		"cloudflare": "MediaWiki\\Config\\GlobalVarConfig::newInstance"
 	},
 	"config": {
 		"CloudflareAPIToken": {
