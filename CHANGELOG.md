@@ -8,6 +8,7 @@ All notable changes to this extension are documented in this file.
 
 - Verified compatibility with MediaWiki 1.47 LTS.
 - Replaced the deprecated global class aliases `Config`, `GlobalVarConfig` and `EventRelayer` with their namespaced names (available since MediaWiki 1.43).
+- Bumped mediawiki-codesniffer to 48.0.2. Composer 2.9+ refuses to install 41.0.0, which pins a version of PHP_CodeSniffer with a security advisory, so the CI could not run.
 
 ## 0.4.0
 

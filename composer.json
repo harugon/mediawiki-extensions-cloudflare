@@ -20,7 +20,7 @@
     "composer/installers": "^2.0"
   },
   "require-dev": {
-    "mediawiki/mediawiki-codesniffer": "41.0.0",
+    "mediawiki/mediawiki-codesniffer": "48.0.2",
     "mediawiki/mediawiki-phan-config": "0.12.1",
     "mediawiki/minus-x": "1.1.1",
     "php-parallel-lint/php-console-highlighter": "1.0.0",
@@ -45,7 +45,8 @@
   },
   "config": {
     "allow-plugins": {
-      "composer/installers": true
+      "composer/installers": true,
+      "dealerdirect/phpcodesniffer-composer-installer": true
     }
   }
 }
